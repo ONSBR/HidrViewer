@@ -1,7 +1,7 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
   "productName": "HidrViewer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "identifier": "br.com.jhulia.hidrviewer",
   "build": {
     "frontendDist": "../frontend"
@@ -13,7 +13,8 @@
         "width": 800,
         "height": 600,
         "resizable": true,
-        "fullscreen": false
+        "fullscreen": false,
+        "dragDropEnabled": false
       }
     ],
     "security": {
