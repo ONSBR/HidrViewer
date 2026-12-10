@@ -1,6 +1,6 @@
 [package]
 name = "hidrviewer"
-version = "1.0.0"
+version = "1.1.0"
 description = "Visualizador, conversor e editor do arquivo binário hidr.dat das usinas hidrelétricas (NEWAVE, DECOMP, DESSEM)."
 authors = ["Jhulia Ferraz"]
 license = "MIT"

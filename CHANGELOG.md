@@ -5,7 +5,7 @@ Todas as mudanças notáveis neste projeto são documentadas neste arquivo.
 O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/),
 e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
-## [Não lançado]
+## [1.1.0] - 2026-12-10
 
 ### Adicionado
 
@@ -90,5 +90,6 @@ dos instaladores Windows.
 - Edição dos dados de cadastro das usinas hidrelétricas.
 - Distribuição para Windows 64-bit com instaladores NSIS e MSI.
 
+[1.1.0]: https://github.com/ONSBR/HidrViewer/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/ONSBR/HidrViewer/compare/v0.0.1...v1.0.0
 [0.0.1]: https://github.com/ONSBR/HidrViewer/releases/tag/v0.0.1
