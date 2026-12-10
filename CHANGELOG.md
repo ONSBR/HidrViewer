@@ -9,6 +9,13 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ### Adicionado
 
+- Aba **Gráficos**, com busca da usina por número ou nome (sincronizada com a
+  aba Usina), reunindo numa única página:
+  - **Cota × Área × Volume**: curvas cota-volume e cota-área (eixo de área
+    invertido) entre o volume mínimo e o máximo, com as cotas mínima e máxima
+    do cadastro como referência e o volume útil junto às demais informações.
+  - **Coeficientes de evaporação** mensais do cadastro.
+- Chart.js 4.4.7 embutido em `frontend/vendor/` (MIT).
 - Confirmação ao clicar em "Novo arquivo" quando há alterações no hidr.dat
   ainda não exportadas.
 - Importar CSV avisa, antes de aplicar, sobre colunas não reconhecidas (que
