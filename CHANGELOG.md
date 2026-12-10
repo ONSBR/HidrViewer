@@ -16,6 +16,27 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
     do cadastro como referência e o volume útil junto às demais informações.
   - **Coeficientes de evaporação** mensais do cadastro.
 - Chart.js 4.4.7 embutido em `frontend/vendor/` (MIT).
+- Confirmação ao clicar em "Novo arquivo" quando há alterações no hidr.dat
+  ainda não exportadas.
+- Importar CSV avisa, antes de aplicar, sobre colunas não reconhecidas (que
+  seriam ignoradas), códigos de usina repetidos e linhas sem código válido,
+  permitindo cancelar.
+
+### Corrigido
+
+- Números com separador de milhar ou separadores ambíguos (ex.: `1.234,56`,
+  `1,5,7`) eram gravados truncados (`1,234`, `1,5`) sem aviso. Agora são
+  recusados, com mensagem na edição da célula e na importação de CSV.
+- Valores de CSV que não podem ser lidos eram descartados em silêncio (mantendo
+  o valor anterior). Agora a importação lista usina, coluna e valor recusados.
+- Valores que corrompiam o hidr.dat sem aviso agora são recusados, na edição da
+  célula e na importação de CSV, com o motivo: inteiro fora da faixa de 32 bits
+  (`3e9` virava `-1294967296`), real fora da faixa do REAL*4/REAL*8 (virava
+  `Infinity`), texto maior que o campo (era cortado) e caracteres fora do ASCII
+  (acentos, `ç`, `–`).
+- Tipo de perda 3 (coeficiente K), já previsto no cabeçalho do CSV
+  (`1=%/2=M/3=K`), era recusado como erro e bloqueava a exportação. Agora é
+  aceito.
 
 ## [1.0.0] - 2026-07-15
 
